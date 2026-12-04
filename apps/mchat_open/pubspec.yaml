@@ -1,0 +1,35 @@
+name: mchat_open
+description: Local-First AI Companion & Agentic Flutter Client (Open-Source Edition).
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  agentic_web_search:
+    path: ../../packages/agentic_web_search
+  pragmatic_sticker_engine:
+    path: ../../packages/pragmatic_sticker_engine
+  seamless_panel_dock:
+    path: ../../packages/seamless_panel_dock
+  http: ^1.6.0
+  flutter_markdown_plus: ^1.0.12
+  path_provider: ^2.1.6
+  image: ^4.13.1
+  url_launcher: ^6.3.3
+
+dependency_overrides:
+  path_provider_android: 2.2.23
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/demo_stickers/

@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  dart_packages:
+    name: Pure Dart Packages (analyze & test)
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        package:
+          - packages/agentic_web_search
+          - packages/pragmatic_sticker_engine
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+      - name: Pub get
+        working-directory: ${{ matrix.package }}
+        run: dart pub get
+      - name: Analyze
+        working-directory: ${{ matrix.package }}
+        run: dart analyze --fatal-infos
+      - name: Test
+        working-directory: ${{ matrix.package }}
+        run: dart test
+
+  flutter_packages:
+    name: Flutter Package & App (analyze & test)
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        package:
+          - packages/seamless_panel_dock
+          - apps/mchat_open
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - name: Pub get
+        working-directory: ${{ matrix.package }}
+        run: flutter pub get
+      - name: Analyze
+        working-directory: ${{ matrix.package }}
+        run: flutter analyze
+      - name: Test
+        working-directory: ${{ matrix.package }}
+        run: flutter test

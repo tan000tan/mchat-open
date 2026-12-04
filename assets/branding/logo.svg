@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="mchatGrad" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#0F172A"/>
+  <rect x="14" y="14" width="100" height="100" rx="24" fill="url(#mchatGrad)" fill-opacity="0.16" stroke="url(#mchatGrad)" stroke-width="2.5"/>
+  <path d="M36 46C36 39.373 41.373 34 48 34H80C86.627 34 92 39.373 92 46V70C92 76.627 86.627 82 80 82H58L42 94V82H48C41.373 82 36 76.627 36 70V46Z" fill="#0F172A" stroke="#E2E8F0" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="53" cy="58" r="5" fill="#4F46E5"/>
+  <circle cx="64" cy="58" r="5" fill="#0EA5E9"/>
+  <circle cx="75" cy="58" r="5" fill="#10B981"/>
+</svg>

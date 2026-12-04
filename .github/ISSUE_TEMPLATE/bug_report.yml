@@ -1,0 +1,27 @@
+name: Bug Report
+description: Report a bug in MChat Open or any monorepo package
+labels: [ "bug" ]
+body:
+  - type: dropdown
+    id: package
+    attributes:
+      label: Affected Package
+      options:
+        - apps/mchat_open
+        - packages/agentic_web_search
+        - packages/pragmatic_sticker_engine
+        - packages/seamless_panel_dock
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the issue and steps to reproduce.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: Android 14 / Flutter 3.x / Dart 3.x

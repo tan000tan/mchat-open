@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" width="1100" height="420" fill="none">
+  <rect width="1100" height="420" rx="20" fill="#0F172A"/>
+  <rect x="350" y="34" width="400" height="84" rx="16" fill="#1E293B" stroke="#4F46E5" stroke-width="2"/>
+  <text x="550" y="70" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">apps/mchat_open</text>
+  <text x="550" y="98" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Editorial Slate UI · 3-Layer Local Memory · Offline Demo Mode</text>
+
+  <line x1="550" y1="118" x2="200" y2="210" stroke="#64748B" stroke-width="2"/>
+  <line x1="550" y1="118" x2="550" y2="210" stroke="#64748B" stroke-width="2"/>
+  <line x1="550" y1="118" x2="900" y2="210" stroke="#64748B" stroke-width="2"/>
+
+  <rect x="50" y="210" width="300" height="160" rx="16" fill="#1E293B" stroke="#0EA5E9" stroke-width="2"/>
+  <text x="200" y="248" text-anchor="middle" fill="#38BDF8" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">agentic_web_search</text>
+  <text x="200" y="280" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, sans-serif" font-size="13">Concurrent Dual-Source Retrieval</text>
+  <text x="200" y="305" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="12">UTF-8 Safe Decode · WebPhase Stream</text>
+  <text x="200" y="330" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="12">Pure Dart · Zero Flutter Dependency</text>
+
+  <rect x="400" y="210" width="300" height="160" rx="16" fill="#1E293B" stroke="#6366F1" stroke-width="2"/>
+  <text x="550" y="248" text-anchor="middle" fill="#818CF8" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">pragmatic_sticker_engine</text>
+  <text x="550" y="280" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, sans-serif" font-size="13">3-Mode Pragmatic Planner</text>
+  <text x="550" y="305" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="12">Anti-Repeat · Fast Bypass · Diagnostics</text>
+  <text x="550" y="330" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="12">Pure Dart · Zero Flutter Dependency</text>
+
+  <rect x="750" y="210" width="300" height="160" rx="16" fill="#1E293B" stroke="#10B981" stroke-width="2"/>
+  <text x="900" y="248" text-anchor="middle" fill="#34D399" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">seamless_panel_dock</text>
+  <text x="900" y="280" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, sans-serif" font-size="13">Zero-Jank Keyboard / Tray Dock</text>
+  <text x="900" y="305" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="12">Bi-directional Drag · Pinned + Slot Grid</text>
+  <text x="900" y="330" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="12">TopFadeScrollContainer</text>
+</svg>

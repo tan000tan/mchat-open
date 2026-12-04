@@ -1,0 +1,11 @@
+name: pragmatic_sticker_engine
+description: Pre-reply pragmatic sticker planner with reasoning-model stripping, social burst tracking, and signature sticker memory.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.30.0
