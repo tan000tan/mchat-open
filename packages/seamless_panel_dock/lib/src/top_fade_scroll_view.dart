@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// Wraps a scrollable list so content extends behind a translucent/floating
 /// header (including custom wallpapers) and fades smoothly at the top edge via
@@ -24,9 +24,9 @@ class TopFadeScrollContainer extends StatelessWidget {
           begin: Alignment.topCenter,
           end: Alignment.bottomCenter,
           colors: const <Color>[
-            Colors.transparent,
-            Colors.white,
-            Colors.white,
+            Color(0x00000000),
+            Color(0xFFFFFFFF),
+            Color(0xFFFFFFFF),
           ],
           stops: <double>[0.0, stop, 1.0],
         ).createShader(bounds);
