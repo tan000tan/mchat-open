@@ -145,6 +145,8 @@ flutter run
 
 > **Tip:** On first launch without any API keys configured, tap **"进入离线演示模式"** (*Enter Offline Demo Mode*) on the home screen to test dual-source search traces, `sticker_only` / `text_and_sticker` scheduling, and live diagnostic updates locally.
 
+<!-- TODO(截图): docs/screenshots/，真机界面截图拍摄清单见整改报告 -->
+
 ---
 
 ## Privacy & License
