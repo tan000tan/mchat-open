@@ -152,4 +152,5 @@ flutter run
 ## Privacy & License
 
 - **Local-First**: Conversations, 3-layer memories, and search credentials stay on-device. Zero analytics or crash-reporting SDKs.
+- **Web Search Data Flow**: Local storage does not mean offline search — when web search is enabled, search queries are sent to the configured external search sources (e.g., Zhihu / Keenable) to retrieve results.
 - **License**: Released under the [MIT License](LICENSE).
